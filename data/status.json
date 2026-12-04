@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-03T19:36:56.403250+00:00",
-  "date_et": "2026-12-03",
+  "updated_utc": "2026-12-04T18:50:12.503266+00:00",
+  "date_et": "2026-12-04",
   "season": "2026-27",
   "source": "ESPN historical box scores + third-party FanDuel odds feed",
-  "historical_rows": 6865,
-  "projections": 528,
-  "priced_props": 364,
+  "historical_rows": 7094,
+  "projections": 352,
+  "priced_props": 348,
   "odds_mode": "validated FanDuel API rows",
   "caveat": "Experimental, uncalibrated probabilities and ROI. No verified injury or lineup feed. Check prices and availability directly at FanDuel."
 }
